@@ -39,7 +39,6 @@ Les tests sont réalisés sur mon propre laboratoire, dans un environnement que 
 
 ## Évolutions prévues
 -	Ajouter la supervision des ressources système d'OPNsense et du Raspberry Pi : processeur, mémoire, stockage, température et interfaces réseau.
--	Segmentation du LAN sous la forme de VLAN lorsque je disposerai d'un switch manageable.
 -	Concevoir une architecture réseau sur AWS.
 -	Utiliser Terraform pour versionner et déployer l'infrastructure cloud de mon propre lab.
 -	Étudier le fonctionnement de la journalisation, de la gestion des identités/accès (IAM) et des mécanismes de détection d'intrusion dans le cloud.
